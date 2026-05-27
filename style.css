@@ -1,0 +1,427 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.navbar img{
+    width: 6vw;
+}
+
+.navbar p {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.navbar button{
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.btn1{
+    border: none;
+    background-color: white;
+}
+.btn2{
+    background-color: black;
+    color: white;
+}
+
+.btn{
+    width: fit-content;
+    height: fit-content;
+    background-color:rgb(242, 242, 245);
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+}
+
+.btnS{
+    background-color: white;
+    color: rgb(128, 136, 143);
+}
+
+.container h1{
+    font-size: 5rem;
+    font-weight: 100;
+}
+
+.container p{
+    font-size: 1.5rem;
+    font-weight: 100;
+}
+
+.searchbar{
+    width: 60%;
+    height: 60px;
+
+    background-color: white;
+    border-radius: 50px;
+
+    margin: auto;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border: 1px solid black;
+}
+
+.searchbar input{
+    width: 60%;
+    border: none;
+    outline: none;
+    font-size: 20px;
+    color: gray;
+}
+
+.searchright{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.searchright p{
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.searchicon{
+    width: 50px;
+    height: 50px;
+
+    background-color: #ea4c89;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 22px;
+}
+
+.topsection{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.btnsection{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.centerbtn{
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding-top: 80px;
+    padding-bottom: 40px;
+}
+.buttons{
+    width: fit-content;
+    height: fit-content;
+    background-color:rgb(242, 242, 245);
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+}
+
+.cen{
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+/* card section  */
+.cartSection{
+    gap: 10px;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-areas: 
+    "box1 box2 box3 box4"
+    "box5 box6 box7 box8"
+    "box9 box10 box11 box12"
+    ;
+    margin-top: 0;
+    padding-top: 0;
+    align-items: start;
+}
+
+.box{
+    background-color: none;
+    gap: 10px;
+    border: 1px solid black;
+    padding: 10px;
+    border: none;
+}
+
+.box1{
+    grid-area: box1;
+}.box2{
+    grid-area: box2;
+}.box3{
+    grid-area: box3;
+}.box4{
+    grid-area: box4;
+}.box5{
+    grid-area: box5;
+}.box6{
+    grid-area: box6;
+}.box7{
+    grid-area: box7;
+}.box8{
+    grid-area: box8;
+}.box9{
+    grid-area: box9;
+}.box10{
+    grid-area: box10;
+}.box11{
+    grid-area: box11;
+}.box12{
+    grid-area: box12;
+}
+
+
+.cart{
+    /* width: 340px;
+    height: 400px; */
+    width: 100%;
+    height: 100%;
+}
+
+.cart img{
+    /* width: 350px; */
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: contain;
+    object-fit: cover;
+}
+
+.card{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.topcart{
+    display: flex;
+    justify-content: space-around;
+}
+
+.cont p {
+    font-size: 22px;
+}
+
+.cont i{
+    background-color: white;
+    color: black;
+    padding: 12px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.cont{
+    display: flex;
+    justify-content: space-around;
+    gap: 3px;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+      background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.9),
+        rgba(0,0,0,0.5),
+        transparent
+    );
+
+    padding: 20px;
+    color: white;
+
+    align-items: center;
+    background-color: linear-gradient(transparent, rgba(0,0,0,0.8));
+
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.4s ease;
+
+}
+
+.card:hover .cont{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cardhead{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.cardhead img{
+    width: 25px;
+}
+
+.cartdetails{
+    display: flex;
+    justify-content: space-between;
+}
+.cardhead p{
+    font-size: 1rem;
+    font-weight: 700;
+}
+.pro{
+    width: fit-content;
+    height: fit-content;
+    background-color: rgb(128, 136, 143);
+    text-align: center;
+    padding: 0px 6px;
+}
+
+.like{
+    display: flex;
+    gap: 5px;
+}
+
+.like p{
+    font-size: 1rem;
+}
+.cartbtn{
+    text-align: center;
+}
+.aftercardbtn{
+    width: fit-content;
+    height: fit-content;
+    padding: 4px 10px;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.wrapper{
+    width: 100%;
+    overflow: hidden;
+    padding-top: 80px;
+}
+
+.track{
+    display: flex;
+    width: max-content;
+
+    animation: scroll 15s linear infinite;
+}
+
+.slider{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    padding-right: 80px;
+}
+
+.slider img{
+    width: 8vw;
+    flex-shrink: 0;
+}
+
+@keyframes scroll{
+
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-50%);
+    }
+
+}
+
+footer{
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.ftr{
+    display: flex;
+    justify-content: space-around;
+}
+
+.ftr img{
+    width: 7vw;
+}
+
+.about{
+    display: flex;
+    /* align-items: center; */
+    gap: 30px;
+}
+
+.about p{
+    font-weight: 900;
+}
+
+.social{
+    display: flex;
+    gap: 10px;
+}
+
+.Cookies{
+    display: flex;
+    justify-content: space-around;
+    gap: 32%;
+    color: rgb(130, 131, 133);
+    padding-bottom: 30px;
+}
+.left{
+    display: flex;
+    gap: 10px;
+}
+.right{
+    display: flex;
+    gap: 10px;
+}
